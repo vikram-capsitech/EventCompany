@@ -1,0 +1,157 @@
+Build a responsive, animated React landing website for “Rajpurohit Events.”
+
+Business facts (use verbatim):
+
+Name: Rajpurohit Events
+
+Tagline: Taste of Rajasthan. Events for every occasion.
+
+Founded: 1995
+
+Experience: 2,500+ successful events, 1,500+ happy clients
+
+Services: Full-service event management (end-to-end planning, décor, production, logistics, artist management, stage, sound, lighting) and catering (veg & non-veg options; Rajasthani specialties + multi-cuisine)
+
+Coverage: Gujarat & Rajasthan (primary), available for other Indian states to deliver Taste of Rajasthan
+
+Heritage/USP: Rajpurohit family bringing authentic Rajasthani flavors with specialist chefs for every dish
+
+Phone: +91 96804 90601, +91 94141 35795
+
+WhatsApp CTA: +91 96804 90601
+
+Technical stack & structure:
+
+Framework: React (latest) with a modern UI library (Tailwind CSS or shadcn/ui).
+
+Animations: Framer Motion (page sections on scroll, subtle parallax in hero, tasteful loader).
+
+Routing: Single-page landing (sections scroll) with smooth scrolling and active section highlights.
+
+Accessibility: Proper color contrast, semantically structured HTML, focus states, aria labels.
+
+Performance: Lazy-load images, responsive Next-gen formats (if possible), compress assets.
+
+Theme & visuals:
+
+Light theme, clean and premium.
+
+Color direction (you choose final palette): saffron/gold accents, sandstone/ivory base, emerald or maroon highlights.
+
+Typography: Elegant serif for headings + clean sans for body.
+
+Imagery: Use royalty-free images (Unsplash/Pexels) of: luxury banquets, Rajasthani thali, live counters, wedding décor, corporate events, folk elements (without violating trademarks). Include descriptive alt text.
+
+Must-have components/sections:
+
+Animated loader related to food/event (e.g., rotating thali or blooming marigold) for 1–1.5s, then fade into hero.
+
+Hero section with headline, subheadline, key CTA buttons:
+
+Primary CTA: “WhatsApp Us” (floating overlay button, always visible) → link to https://wa.me/919680490601
+
+Secondary CTA: “Raise a Query” opens a modal form.
+
+About Us: Rajpurohit heritage, “Taste of Rajasthan,” founded 1995.
+
+Services (cards with icons):
+
+Event Management: weddings, receptions, corporate events, concerts, cultural shows, sangeet, mehndi, birthday & anniversary, exhibitions.
+
+Catering: Rajasthani (dal-baati-churma, gatte ki sabzi, ker sangri, laal maas/soya laal maas), North Indian, South Indian, Continental, Live counters, Desserts & sweets.
+
+Signature Cuisine: highlight authenticity, specialist chefs for each cuisine; optional mini-menu with badges (veg/non-veg, spicy, Jain-friendly).
+
+Stats/Trust band: animated counters for 2,500+ Events, 1,500+ Happy Clients, Since 1995.
+
+Gallery/Showcase: responsive masonry or grid with lightbox; filter by Wedding/Corporate/Food/Decor.
+
+Testimonials: 4–6 cards with star ratings and short quotes.
+
+Process/How we work: Inquiry → Consultation → Tasting/Proposal → Planning → Event Day → Feedback.
+
+FAQ: 6–8 questions (pricing, regions, pure veg/Jain options, bulk corporate, hygiene & safety).
+
+Contact & CTAs:
+
+Floating WhatsApp overlay button (bottom-right) → https://wa.me/919680490601
+
+“Raise a Query” form (modal) with fields: Name, Phone (required, Indian format), Email, Event Type (select), City/State, Event Date, Guest Count, Message. On submit: validate + show success toast; for now, print to console and prepare an easy fetch POST placeholder.
+
+Clickable phone numbers and email placeholder.
+
+Address placeholder (can be updated later).
+
+Footer & compliance:
+
+Footer with quick links (About, Services, Gallery, Contact, WhatsApp), social placeholders, © Rajpurohit Events.
+
+Add schema.org JSON-LD for LocalBusiness (name, phones, areas served: Rajasthan, Gujarat, India).
+
+UX details:
+
+Navbar: sticky with scroll-shadow; smooth section scroll; active link highlighting.
+
+Buttons: large, rounded, high-contrast; hover micro-interactions.
+
+Sections: subtle reveal animations on scroll; parallax texture in hero (very light).
+
+Forms: Inline validation; numeric masks; success/error states.
+
+Content writing tone: warm, premium, reliable, rooted in Rajasthani hospitality.
+
+SEO basics:
+
+Meta title: “Rajpurohit Events – Event Management & Catering | Taste of Rajasthan”
+
+Meta description: “Since 1995, Rajpurohit Events delivers full-service event management and authentic Rajasthani catering across Gujarat & Rajasthan—now serving other states.”
+
+Open Graph/Twitter tags; favicon.
+
+Deliverables:
+
+React project with organized folders:
+
+src/
+  assets/ (images, logo placeholders)
+  components/ (Hero, Stats, Services, Cuisine, Gallery, Testimonials, FAQ, Contact, Footer, Nav, WhatsAppButton, QueryFormModal)
+  sections/ (About, Process)
+  hooks/ (useScrollSpy, useModal)
+  styles/ (globals.css, tailwind.css if used)
+  data/ (services.ts, faq.ts, testimonials.ts, gallery.ts)
+  App.tsx, main.tsx
+
+
+Tailwind configured (or shadcn/ui).
+
+Framer Motion animations implemented.
+
+Floating WhatsApp overlay button and Query modal working.
+
+Mobile-first responsiveness tested (≤360px up to ≥1440px).
+
+Placeholder submit endpoint ready to swap to real backend.
+
+Copy to use inside the site (can paraphrase but keep facts):
+
+Hero heading: “Events that feel like home. Flavours that taste like Rajasthan.”
+
+Subtext: “Since 1995, Rajpurohit Events has crafted unforgettable celebrations with authentic Rajasthani catering and end-to-end event management across Gujarat & Rajasthan.”
+
+CTA buttons: “WhatsApp Us” / “Raise a Query”
+
+Trust line: “2,500+ events • 1,500+ happy clients • Family-run since 1995”
+
+Short USP bullets: “Rajpurohit heritage,” “Specialist chefs for every cuisine,” “Full planning to flawless execution.”
+
+Acceptance criteria:
+
+Lighthouse-friendly, accessible, and responsive.
+
+Floating WhatsApp overlay button works and is always visible.
+
+Query form validates and shows success state.
+
+Gallery lightbox and filters work.
+
+Loader and section animations are smooth, not heavy.
