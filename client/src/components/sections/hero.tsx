@@ -1,16 +1,17 @@
 import { motion } from "framer-motion";
-import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, MessageCircle } from "lucide-react";
 
 export default function Hero() {
-  const [showQueryModal, setShowQueryModal] = useState(false);
-
   const scrollToNext = () => {
     const nextSection = document.querySelector("#stats");
     if (nextSection) {
       nextSection.scrollIntoView({ behavior: "smooth" });
     }
+  };
+
+  const openQueryModal = () => {
+    window.dispatchEvent(new CustomEvent('openQueryModal'));
   };
 
   return (
@@ -83,7 +84,7 @@ export default function Hero() {
             variant="outline"
             size="lg"
             className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-secondary px-8 py-4 text-lg font-semibold transition-all duration-300 hover:scale-105"
-            onClick={() => setShowQueryModal(true)}
+            onClick={openQueryModal}
             data-testid="query-cta"
           >
             <MessageCircle className="w-6 h-6 mr-2" />
